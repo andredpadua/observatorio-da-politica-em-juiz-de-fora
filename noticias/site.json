@@ -1,0 +1,15 @@
+{
+ "nome": "Observatório da Política em Juiz de Fora",
+ "url": "https://andredpadua.github.io/observatorio-da-politica-em-juiz-de-fora/",
+ "de": "de Juiz de Fora",
+ "dados": "CIDADE",
+ "materia": "https://sapl.juizdefora.mg.leg.br/materia/",
+ "veto": "da prefeita",
+ "retirar": true,
+ "ilustracao": "Ilustração de Juiz de Fora",
+ "escuro": [
+  696,
+  912
+ ],
+ "largura": 1200
+}
