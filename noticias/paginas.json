@@ -618,5 +618,67 @@
    }
   ],
   "previa": "1-914d5a"
+ },
+ {
+  "endereco": "postos-de-saude-atendem-so-ate-quarta-dia-30",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Postos de saúde atendem só até quarta, dia 30",
+   "resumo": "As unidades básicas reabrem na segunda, 28, e funcionam até quarta, 30. As UPAs, o HPS e o Pronto Atendimento Infantil abrem 24 horas.",
+   "angulo": "Quem precisa de receita, vacina ou curativo deve ir até quarta. Nos feriados nacionais, como 1º de janeiro, o ônibus é gratuito na cidade.",
+   "fonte": "Prefeitura de Juiz de Fora",
+   "url": "https://www.pjf.mg.gov.br/noticias/view.php?modo=link2&idnoticia2=90236",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-30",
+    "texto": "Último dia do ano com atendimento nos postos de saúde.",
+    "url": "https://www.pjf.mg.gov.br/noticias/view.php?modo=link2&idnoticia2=90236"
+   }
+  ],
+  "previa": "1-1ilko08"
+ },
+ {
+  "endereco": "feira-do-alto-dos-passos-passa-para-quinta-dia-31",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Feira do Alto dos Passos passa para quinta, dia 31",
+   "resumo": "A feira livre seria na sexta, 1º de janeiro. As feiras noturnas da Praça da Estação e da Praça Deputado Clodesmidt Riani ficam suspensas até a virada.",
+   "angulo": "O calendário normal das feiras volta em 2 de janeiro.",
+   "fonte": "Prefeitura de Juiz de Fora",
+   "url": "https://www.pjf.mg.gov.br/noticias/view.php?modo=link2&idnoticia2=90224",
+   "data": "2026-12-22"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-31",
+    "texto": "Feira livre do Alto dos Passos, antecipada por causa do feriado.",
+    "url": "https://www.pjf.mg.gov.br/noticias/view.php?modo=link2&idnoticia2=90224"
+   }
+  ],
+  "previa": "1-1q1rel0"
+ },
+ {
+  "endereco": "bancos-fecham-de-quinta-ate-domingo",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Bancos fecham de quinta até domingo",
+   "resumo": "As agências não abrem de 31 de dezembro a 3 de janeiro. O atendimento presencial volta na segunda, dia 4. O Pix funciona todos os dias.",
+   "angulo": "Quarta, dia 30, é o último dia do ano para resolver algo no balcão.",
+   "fonte": "BHAZ",
+   "url": "https://bhaz.com.br/noticias/brasil/bancos-terao-horario-especial-no-fim-de-ano-veja-quando-as-agencias-abrem-e-fecham/",
+   "data": "2026-12-22"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [],
+  "previa": "1-1rzlnzd"
  }
 ]
