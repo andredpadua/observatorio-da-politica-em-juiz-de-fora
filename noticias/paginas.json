@@ -479,12 +479,12 @@
   "apuracao": {
    "eixo": "Dinheiro público",
    "titulo": "Prefeitura publicou R$ 110,5 milhões em compras, 68% em saúde",
-   "resumo": "Foram 37 licitações e contratações de 8/11 a 28/12. Equipamentos médicos e medicamentos estão entre as maiores.",
+   "resumo": "Foram 37 licitações e contratações de 9/11 a 29/12. Equipamentos médicos e medicamentos estão entre as maiores.",
    "porque": "O contrato de R$ 50 milhões com a Caixa para a folha de pagamento ficou fora da soma.",
    "doc": "Compras da Prefeitura no PNCP",
    "url": "https://pncp.gov.br/app/editais?q=&orgaos=18338178000102",
    "docs": [],
-   "data": "2026-12-28"
+   "data": "2026-12-29"
   },
   "fatos": [],
   "previa": "1-3q7a2u"
@@ -831,5 +831,159 @@
   "edicao_de": "2026-12-28",
   "fatos": [],
   "previa": "1-1tpv33i"
+ },
+ {
+  "endereco": "emendas-dos-vereadores-somam-r-46-3-milhoes",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Emendas dos vereadores somam R$ 46,3 milhões",
+   "resumo": "Cada um dos 23 vereadores indica cerca de R$ 2 milhões do orçamento. A saúde fica com R$ 25,3 milhões, o esporte com R$ 4,87 milhões e a educação com R$ 3,09 milhões.",
+   "angulo": "O valor é 14% menor que o de 2026, no cálculo do observatório. Emenda aprovada só vira serviço quando é paga.",
+   "fonte": "Câmara de Juiz de Fora",
+   "url": "https://www.camarajf.mg.gov.br/www/noticias/exibir/15389/Emendas-Parlamentares---Vereadores-destinam-R-463-milhoes-em-recursos-para-Juiz-de-Fora.html",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [],
+  "previa": "1-66n2e9"
+ },
+ {
+  "endereco": "agua-volta-aos-poucos-na-zona-norte",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Água volta aos poucos na Zona Norte",
+   "resumo": "A Cesama consertou no dia 26 a tubulação rompida no Acesso Norte. Nova Era, Santa Lúcia e Vila Esperança I e II foram afetados, e parte da área ainda dependia de caminhão-pipa ontem.",
+   "angulo": "Para avisar que a água não voltou, ligue 115 ou 0800 115 3232.",
+   "fonte": "Tribuna de Minas",
+   "url": "https://tribunademinas.com.br/noticias/cidade/28-12-2026/cesama-finaliza-reparo-em-tubulacao-rompida-no-acesso-norte.html",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [],
+  "previa": "1-188qrue"
+ },
+ {
+  "endereco": "prefeita-veta-placas-sobre-entrega-para-adocao",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Prefeita veta placas sobre entrega para adoção",
+   "resumo": "O projeto de Roberta Lopes (PL) obrigava todas as unidades de saúde, públicas e privadas, a fixar o aviso. Margarida Salomão (PT) diz que a regra é desproporcional e pode constranger mulheres.",
+   "angulo": "A entrega voluntária continua sendo um direito previsto em lei federal. A Câmara ainda vai analisar o veto.",
+   "fonte": "Diário Oficial de Juiz de Fora",
+   "url": "https://www.pjf.mg.gov.br/e_atos/e_atos_vis.php?id=149424",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-29",
+  "situacao": {
+   "projeto": "Placas sobre entrega para adoção (PL 81/2025)",
+   "texto": "Vetado pela prefeita em 28/12; a Câmara vai analisar o veto",
+   "data": "2026-12-28"
+  },
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-28",
+    "texto": "Veto às placas em unidades de saúde",
+    "url": "https://www.pjf.mg.gov.br/e_atos/e_atos_vis.php?id=149424"
+   }
+  ],
+  "previa": "1-1bjgi3p"
+ },
+ {
+  "endereco": "antigo-expominas-reabre-como-centro-de-eventos-da-fiemg",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Antigo Expominas reabre como centro de eventos da Fiemg",
+   "resumo": "A federação pagou R$ 39,6 milhões pelo espaço, na BR-040, que recebe até 13 mil pessoas. Um centro de pesquisa também está nos planos.",
+   "angulo": "A prefeita assinou um termo para mudar a lei municipal e ampliar os usos do local.",
+   "fonte": "Tribuna de Minas",
+   "url": "https://tribunademinas.com.br/noticias/cidade/29-12-2026/fiemg-inaugura-expo-center-e-anuncia-novos-projetos-para-juiz-de-fora.html",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [],
+  "previa": "1-1041dsh"
+ },
+ {
+  "endereco": "rua-senador-feliciano-pena-se-prepara-para-receber-asfalto",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Rua Senador Feliciano Pena se prepara para receber asfalto",
+   "resumo": "A drenagem no Mariano Procópio entra na fase final. A empresa compacta o solo antes da pavimentação.",
+   "angulo": "Não estacione na rua até o fim do serviço. A obra faz parte do plano contra enchentes no Córrego São Pedro.",
+   "fonte": "Prefeitura de Juiz de Fora",
+   "url": "https://www.pjf.mg.gov.br/noticias/view.php?modo=link2&idnoticia2=90250",
+   "data": "2026-12-28",
+   "img": "https://www.pjf.mg.gov.br/noticias/arquivo/WhatsAppImage2026-12-28at16_174127.jpg",
+   "credito": "Prefeitura de Juiz de Fora"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [],
+  "previa": "1-181k2no"
+ },
+ {
+  "endereco": "caminhao-grande-tem-hora-para-parar-nas-rodovias-federais",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Caminhão grande tem hora para parar nas rodovias federais",
+   "resumo": "A restrição vale na quinta, das 16h às 22h, na sexta, das 6h às 12h, e no domingo, dia 3, das 16h às 22h. Atinge veículos acima de 2,60 m de largura, 4,40 m de altura, 19,80 m de comprimento ou 58,5 toneladas.",
+   "angulo": "A regra vale em Minas inteira e alcança a BR-040 e a BR-267.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/cidades/2026/12/21/circulacao-de-veiculos-de-carga-em-rodovias-de-mg-e-restringida-pela-prf-veja-detalhes",
+   "data": "2026-12-21"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-31",
+    "texto": "Caminhões com excesso de peso ou tamanho não circulam nas rodovias federais, das 16h às 22h.",
+    "url": "https://www.otempo.com.br/cidades/2026/12/21/circulacao-de-veiculos-de-carga-em-rodovias-de-mg-e-restringida-pela-prf-veja-detalhes"
+   }
+  ],
+  "previa": "1-3jcg6c"
+ },
+ {
+  "endereco": "de-cada-dez-propostas-da-camara-quase-nove-sao-requerimentos",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "De cada dez propostas da Câmara, quase nove são requerimentos",
+   "resumo": "Em 2025 e 2026 foram 19.617 proposições, 16.987 delas requerimentos. Os projetos de lei aprovados passaram de 251 para 292 de um ano para o outro.",
+   "angulo": "O número de propostas diz pouco sobre resultado. Projeto aprovado e emenda paga são medidas melhores.",
+   "fonte": "Câmara de Juiz de Fora",
+   "url": "https://www.camarajf.mg.gov.br/www/noticias/exibir/15388/Bienio-20252026---Camara-de-Juiz-de-Fora-soma-mais-de-19-mil-proposicoes.html",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [],
+  "previa": "1-lg96zn"
+ },
+ {
+  "endereco": "emendas-de-vereadores-encolhem-14-no-orcamento-de-2027",
+  "publicada": "2026-12-29",
+  "apuracao": {
+   "eixo": "Câmara",
+   "titulo": "Emendas de vereadores encolhem 14% no orçamento de 2027",
+   "resumo": "São 806 indicações, no total de R$ 46.279.327,39. No orçamento de 2026 eram 971, com R$ 53.622.814,52. A queda percentual é cálculo do observatório.",
+   "porque": "Até 31 de agosto, só cerca de 13% das emendas de 2026 tinham sido pagas, segundo a Tribuna de Minas.",
+   "doc": "Câmara de Juiz de Fora",
+   "url": "https://www.camarajf.mg.gov.br/www/noticias/exibir/15389/Emendas-Parlamentares---Vereadores-destinam-R-463-milhoes-em-recursos-para-Juiz-de-Fora.html",
+   "docs": [
+    {
+     "doc": "Tribuna de Minas, 1º/9/2026",
+     "url": "https://tribunademinas.com.br/noticias/cidade/01-09-2026/apenas-13-das-emendas-parlamentares-de-2026-foram-pagas-em-juiz-de-fora.html"
+    }
+   ],
+   "data": "2026-12-29"
+  },
+  "fatos": [],
+  "previa": "1-l84u4t"
  }
 ]
