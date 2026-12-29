@@ -985,5 +985,28 @@
   },
   "fatos": [],
   "previa": "1-l84u4t"
+ },
+ {
+  "endereco": "cpi-das-emendas-ouve-ex-secretario-de-saude-em-7-de-janeiro",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "CPI das Emendas ouve ex-secretário de Saúde em 7 de janeiro",
+   "resumo": "Ivan Chebli e o ex-assessor Diego Pires falam às 11h. A comissão aprovou hoje mais convocações, de servidores e ex-servidores da Fazenda, do Governo, da Saúde e do Planejamento.",
+   "angulo": "A CPI investiga como as emendas da saúde foram pagas nos últimos cinco anos. Ser convocado não é acusação.",
+   "fonte": "Câmara de Juiz de Fora",
+   "url": "https://www.camarajf.mg.gov.br/www/noticias/exibir/15390/Comissao-Parlamentar---CPI-aprova-novas-convocacoes-e-agenda-duas-oitivas.html",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-07",
+    "texto": "CPI das Emendas da Saúde ouve Ivan Chebli e Diego Pires, às 11h.",
+    "url": "https://www.camarajf.mg.gov.br/www/noticias/exibir/15390/Comissao-Parlamentar---CPI-aprova-novas-convocacoes-e-agenda-duas-oitivas.html"
+   }
+  ],
+  "previa": "1-rnvpt0"
  }
 ]
