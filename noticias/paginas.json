@@ -1141,5 +1141,79 @@
   "edicao_de": "2026-12-30",
   "fatos": [],
   "previa": "1-vcsuax"
+ },
+ {
+  "endereco": "governo-federal-autoriza-r-86-4-milhoes-para-refazer-a-gentil",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Governo federal autoriza R$ 86,4 milhões para refazer a Gentil Forn",
+   "resumo": "O dinheiro é financiamento do FGTS, pela Caixa. Com a parte da Prefeitura, a obra chega a cerca de R$ 91 milhões. A estrada está fechada desde fevereiro.",
+   "angulo": "É empréstimo, a cidade terá de pagar. Ainda faltam o projeto de engenharia, o aval da Caixa e a licitação, sem data marcada.",
+   "fonte": "Folha JF",
+   "url": "https://folhajf.com.br/governo-autoriza-financiamento-obras-gentil-forn/",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-30",
+    "texto": "Dinheiro para a Gentil Forn",
+    "url": "https://folhajf.com.br/governo-autoriza-financiamento-obras-gentil-forn/"
+   }
+  ],
+  "previa": "1-1cbjbhq"
+ },
+ {
+  "endereco": "sexta-tem-onibus-de-graca-e-nao-tem-coleta-de-lixo",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Sexta tem ônibus de graça e não tem coleta de lixo",
+   "resumo": "Em 1º de janeiro os ônibus seguem o horário de feriado, sem cobrar passagem. A coleta domiciliar e a seletiva funcionam na quinta, 31, e param na sexta. UPAs e HPS atendem 24 horas.",
+   "angulo": "Postos de saúde e Farmácia Central só reabrem na segunda, 4 de janeiro. Quem usa remédio contínuo precisa buscar hoje.",
+   "fonte": "Prefeitura de Juiz de Fora",
+   "url": "https://www.pjf.mg.gov.br/noticias/view.php?modo=link2&idnoticia2=90251",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-01",
+    "texto": "Ônibus de graça, no horário de feriado. Não há coleta de lixo.",
+    "url": "https://www.pjf.mg.gov.br/noticias/view.php?modo=link2&idnoticia2=90251"
+   },
+   {
+    "tipo": "agenda",
+    "data": "2027-01-04",
+    "texto": "Postos de saúde e Farmácia Central reabrem.",
+    "url": "https://www.pjf.mg.gov.br/noticias/view.php?modo=link2&idnoticia2=90251"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-30",
+    "texto": "Serviços no Ano-Novo",
+    "url": "https://www.pjf.mg.gov.br/noticias/view.php?modo=link2&idnoticia2=90251"
+   }
+  ],
+  "previa": "1-10ooe24"
+ },
+ {
+  "endereco": "agentes-de-transito-atenderam-10-4-mil-ocorrencias-no-ano",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Agentes de trânsito atenderam 10,4 mil ocorrências no ano",
+   "resumo": "O balanço vai de janeiro a novembro e inclui 934 casos de carro parado em frente a garagem e mais de 500 remoções de veículos abandonados.",
+   "angulo": "Para chamar um agente, o telefone é (32) 2104-7400.",
+   "fonte": "Prefeitura de Juiz de Fora",
+   "url": "https://www.pjf.mg.gov.br/noticias/view.php?modo=link2&idnoticia2=90252",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [],
+  "previa": "1-16fsi38"
  }
 ]
