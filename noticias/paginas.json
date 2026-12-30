@@ -229,14 +229,7 @@
   },
   "edicao_de": "2026-12-22",
   "previa": "1-ad0cqw",
-  "fatos": [
-   {
-    "tipo": "agenda",
-    "data": "2027-01-01",
-    "texto": "Nova Mesa Diretora da Câmara assume, com Marlon Siqueira (MDB) na presidência.",
-    "url": "https://www.acessa.com/politica/2026/12/345320-marlon-siqueira-e-eleito-presidente-da-camara-de-juiz-de-fora-para-o-bienio-2027-2028.html"
-   }
-  ]
+  "fatos": []
  },
  {
   "endereco": "cpi-investiga-a-saude-do-servidor",
@@ -479,12 +472,12 @@
   "apuracao": {
    "eixo": "Dinheiro público",
    "titulo": "Prefeitura publicou R$ 110,5 milhões em compras, 68% em saúde",
-   "resumo": "Foram 37 licitações e contratações de 9/11 a 29/12. Equipamentos médicos e medicamentos estão entre as maiores.",
+   "resumo": "Foram 37 licitações e contratações de 10/11 a 30/12. Equipamentos médicos e medicamentos estão entre as maiores.",
    "porque": "O contrato de R$ 50 milhões com a Caixa para a folha de pagamento ficou fora da soma.",
    "doc": "Compras da Prefeitura no PNCP",
    "url": "https://pncp.gov.br/app/editais?q=&orgaos=18338178000102",
    "docs": [],
-   "data": "2026-12-29"
+   "data": "2026-12-30"
   },
   "fatos": [],
   "previa": "1-3q7a2u"
@@ -1008,5 +1001,145 @@
    }
   ],
   "previa": "1-rnvpt0"
+ },
+ {
+  "endereco": "hospital-therezinha-de-jesus-recebe-r-1-1-milhao-em-emendas",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Hospital Therezinha de Jesus recebe R$ 1,1 milhão em emendas",
+   "resumo": "São oito convênios, um por vereador, somando R$ 1.115.713,36 (cálculo do observatório). O maior, de R$ 260 mil, vem de emenda de Roberta Lopes.",
+   "angulo": "O pagamento é em parcela única, e cada convênio vale por 12 meses. A prestação de contas vai mostrar em que o hospital gastou.",
+   "fonte": "Diário Oficial de Juiz de Fora",
+   "url": "https://www.pjf.mg.gov.br/e_atos/e_atos_vis.php?id=149441",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [],
+  "previa": "1-9e9ra5"
+ },
+ {
+  "endereco": "praca-no-caicaras-tera-reforma-de-r-2-77-milhoes",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Praça no Caiçaras terá reforma de R$ 2,77 milhões",
+   "resumo": "A Martins Construção Civil e Ambiental foi contratada para revitalizar a Praça Déa Caputo Monachesi. O contrato é de 22 de dezembro.",
+   "angulo": "O prazo é de 15 meses. Contado da assinatura, termina em março de 2028.",
+   "fonte": "Diário Oficial de Juiz de Fora",
+   "url": "https://www.pjf.mg.gov.br/e_atos/e_atos_vis.php?id=149447",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-30",
+    "texto": "Reforma da praça no Caiçaras",
+    "url": "https://www.pjf.mg.gov.br/e_atos/e_atos_vis.php?id=149447"
+   }
+  ],
+  "previa": "1-1vigfag"
+ },
+ {
+  "endereco": "nova-mesa-da-camara-toma-posse-em-4-de-janeiro",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Nova Mesa da Câmara toma posse em 4 de janeiro",
+   "resumo": "A cerimônia será às 17h30, no Palácio Barbosa Lima. Marlon Siqueira (MDB) assume a presidência, com Julinho Rossignoli (PP) e Zé Márcio Garotinho (PDT) nas vices.",
+   "angulo": "Laiz Perrut (PT) e Dr. Marcelo Condé (Avante) ficam com as secretarias. A presidência decide o que entra na pauta de votação.",
+   "fonte": "Câmara de Juiz de Fora",
+   "url": "https://www.camarajf.mg.gov.br/www/noticias/exibir/15392/Nova-Mesa-Diretora---Cerimonia-de-posse-acontece-no-dia-4-de-janeiro.html",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-04",
+    "texto": "Posse da nova Mesa Diretora da Câmara, às 17h30, com Marlon Siqueira (MDB) na presidência.",
+    "url": "https://www.camarajf.mg.gov.br/www/noticias/exibir/15392/Nova-Mesa-Diretora---Cerimonia-de-posse-acontece-no-dia-4-de-janeiro.html"
+   }
+  ],
+  "previa": "1-5ohaqg"
+ },
+ {
+  "endereco": "cinco-apartamentos-sao-interditados-no-granbery",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Cinco apartamentos são interditados no Granbery",
+   "resumo": "A Prefeitura interditou unidades do prédio nº 50 da Rua Dr. Pedro de Aquino Ramos, a pedido da Defesa Civil.",
+   "angulo": "Os autos são de 28 de dezembro. Imóvel interditado não pode ser ocupado até a liberação.",
+   "fonte": "Diário Oficial de Juiz de Fora",
+   "url": "https://www.pjf.mg.gov.br/e_atos/e_atos_vis.php?id=149470",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [],
+  "previa": "1-1rp78zo"
+ },
+ {
+  "endereco": "sem-subsidio-passagem-custaria-perto-de-r-8-diz-prefeita",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Sem subsídio, passagem custaria perto de R$ 8, diz prefeita",
+   "resumo": "Margarida Salomão (PT) afirmou que a Prefeitura põe R$ 120 milhões no transporte. A licitação dos ônibus foi retirada para refazer os cálculos.",
+   "angulo": "A passagem está em R$ 6. A prefeita também disse que o orçamento de 2027 tem déficit e que a meta é superá-lo até o fim do ano.",
+   "fonte": "Folha JF",
+   "url": "https://folhajf.com.br/entrevista-exclusiva-margarida-salomao-balanco-2026/",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-29",
+    "texto": "Subsídio dos ônibus",
+    "url": "https://folhajf.com.br/entrevista-exclusiva-margarida-salomao-balanco-2026/"
+   }
+  ],
+  "previa": "1-cd6a2x"
+ },
+ {
+  "endereco": "hoje-e-o-ultimo-dia-do-atendimento-da-caixa-para-a-compra",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Hoje é o último dia do atendimento da Caixa para a Compra Assistida",
+   "resumo": "O caminhão fica na Praça Prefeito Tarcísio Delgado das 10h às 15h. Há plantão no segundo piso do Mercado Municipal das 9h às 17h.",
+   "angulo": "É para famílias já habilitadas que indicaram o imóvel. O programa compra casa pronta para quem perdeu a moradia nas chuvas.",
+   "fonte": "Portal Acessa",
+   "url": "https://www.acessa.com/cidade/2026/12/345690-atendimento-do-caminhao-da-caixa-para-compra-assistida-e-prorrogado-ate-30-de-dezembro-em-juiz-de-fora.html",
+   "data": "2026-12-08"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-30",
+    "texto": "Último dia do atendimento da Caixa para a Compra Assistida, na Praça Tarcísio Delgado e no Mercado Municipal.",
+    "url": "https://www.acessa.com/cidade/2026/12/345690-atendimento-do-caminhao-da-caixa-para-compra-assistida-e-prorrogado-ate-30-de-dezembro-em-juiz-de-fora.html"
+   }
+  ],
+  "previa": "1-1oj1mw"
+ },
+ {
+  "endereco": "prefeitura-registra-r-4-49-milhoes-em-remedios-controlados",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Prefeitura registra R$ 4,49 milhões em remédios controlados",
+   "resumo": "São oito atas de preço, válidas por um ano. A soma é cálculo do observatório.",
+   "angulo": "A ata fixa o preço e o teto. A compra só acontece quando a rede pede.",
+   "fonte": "Diário Oficial de Juiz de Fora",
+   "url": "https://www.pjf.mg.gov.br/e_atos/e_atos_vis.php?id=149462",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [],
+  "previa": "1-vcsuax"
  }
 ]
