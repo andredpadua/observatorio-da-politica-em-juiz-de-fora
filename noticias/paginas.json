@@ -1215,5 +1215,201 @@
   "edicao_de": "2026-12-30",
   "fatos": [],
   "previa": "1-16fsi38"
+ },
+ {
+  "endereco": "orcamento-de-2027-e-sancionado-com-rombo-de-r-169-3-milhoes",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Orçamento de 2027 é sancionado com rombo de R$ 169,3 milhões",
+   "resumo": "A Lei 15.560 prevê receita de R$ 5,76 bilhões e despesa de R$ 5,93 bilhões. A prefeita Margarida Salomão (PT) assinou o texto em 29/12.",
+   "angulo": "Para fechar a conta, a Prefeitura terá de arrecadar mais que o previsto ou cortar gastos ao longo do ano.",
+   "fonte": "Diário Oficial de Juiz de Fora",
+   "url": "https://www.pjf.mg.gov.br/e_atos/e_atos_vis.php?id=149477",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-31",
+  "situacao": {
+   "projeto": "Orçamento de 2027",
+   "texto": "Virou a Lei 15.560, sancionada em 29/12",
+   "data": "2026-12-29"
+  },
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-29",
+    "texto": "Orçamento sancionado",
+    "url": "https://www.pjf.mg.gov.br/e_atos/e_atos_vis.php?id=149477"
+   }
+  ],
+  "previa": "1-1ffiaqk"
+ },
+ {
+  "endereco": "prefeita-veta-vans-escolares-nos-corredores-de-onibus",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Prefeita veta vans escolares nos corredores de ônibus",
+   "resumo": "O projeto do vereador Julinho Rossignoli liberava a circulação em horários de aula. A Prefeitura diz que isso prejudicaria os ônibus nos horários de pico.",
+   "angulo": "O veto volta para a Câmara, que pode derrubá-lo.",
+   "fonte": "Diário Oficial de Juiz de Fora",
+   "url": "https://www.pjf.mg.gov.br/e_atos/e_atos_vis.php?id=149486",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-31",
+  "situacao": {
+   "projeto": "Vans escolares nos corredores de ônibus (PL 134/2026)",
+   "texto": "Vetado pela prefeita em 29/12; a Câmara vai analisar o veto",
+   "data": "2026-12-29"
+  },
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-29",
+    "texto": "Veto às vans nos corredores",
+    "url": "https://www.pjf.mg.gov.br/e_atos/e_atos_vis.php?id=149486"
+   }
+  ],
+  "previa": "1-zy91y"
+ },
+ {
+  "endereco": "creche-no-grotao-vai-a-licitacao-por-r-3-66-milhoes",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Creche no Grotão vai a licitação por R$ 3,66 milhões",
+   "resumo": "A obra no bairro Vitorino Braga segue o modelo do FNDE, o fundo federal da educação. A disputa está marcada para 28 de janeiro.",
+   "angulo": "O valor é o estimado no edital. A construção só começa depois da escolha da empresa.",
+   "fonte": "Compras públicas (PNCP)",
+   "url": "https://pncp.gov.br/app/editais/18338178000102/2026/345",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-28",
+    "texto": "Disputa pela obra da creche no Grotão, no Vitorino Braga, às 9h30.",
+    "url": "https://pncp.gov.br/app/editais/18338178000102/2026/345"
+   }
+  ],
+  "previa": "1-1texmff"
+ },
+ {
+  "endereco": "cirurgia-eletiva-dependera-de-leito-livre-para-urgencia",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Cirurgia eletiva dependerá de leito livre para urgência",
+   "resumo": "Para receber novas autorizações do programa Agora Tem Especialistas, o hospital terá de declarar que não usará leitos reservados à urgência. Sem a declaração, a cirurgia não é autorizada.",
+   "angulo": "A regra protege quem chega em estado grave, mas pode atrasar a fila das eletivas. A portaria manda preservar a posição do paciente.",
+   "fonte": "Diário Oficial de Juiz de Fora",
+   "url": "https://www.pjf.mg.gov.br/e_atos/e_atos_vis.php?id=149493",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [],
+  "previa": "1-7ax3bu"
+ },
+ {
+  "endereco": "terreno-do-novo-hps-ganha-seguranca-sem-licitacao",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Terreno do novo HPS ganha segurança sem licitação",
+   "resumo": "A Torre Segurança Eletrônica foi contratada em caráter de emergência por 12 meses para vigiar a área de 23 mil m², no São Dimas. O Estado passou a guarda do terreno à Prefeitura.",
+   "angulo": "A cidade passa a pagar pela vigilância, e a obra do hospital ainda não começou.",
+   "fonte": "Folha JF",
+   "url": "https://folhajf.com.br/prefeitura-seguranca-terreno-novo-hps-juiz-de-fora/",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-30",
+    "texto": "Segurança no terreno do novo HPS",
+    "url": "https://folhajf.com.br/prefeitura-seguranca-terreno-novo-hps-juiz-de-fora/"
+   }
+  ],
+  "previa": "1-ctahtk"
+ },
+ {
+  "endereco": "pode-faltar-agua-em-partes-de-nove-bairros-na-segunda",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Pode faltar água em partes de nove bairros na segunda",
+   "resumo": "A Cemig faz manutenção na rede elétrica em 4 de janeiro, das 9h às 10h30, e pode parar duas unidades da Cesama. Entre as áreas estão Bairu, Bonfim, Manoel Honório, Progresso e Santa Terezinha.",
+   "angulo": "A água volta aos poucos até a noite de segunda. Encher a caixa no domingo ajuda.",
+   "fonte": "Prefeitura de Juiz de Fora",
+   "url": "https://www.pjf.mg.gov.br/noticias/view.php?modo=link2&idnoticia2=90254",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-04",
+    "texto": "Pode faltar água em bairros das regiões Leste, Nordeste e Centro, por manutenção da Cemig das 9h às 10h30.",
+    "url": "https://www.pjf.mg.gov.br/noticias/view.php?modo=link2&idnoticia2=90254"
+   }
+  ],
+  "previa": "1-gfr9hf"
+ },
+ {
+  "endereco": "cidade-abre-136-vagas-em-novembro-enquanto-minas-e-o-pais-fecham",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Cidade abre 136 vagas em novembro, enquanto Minas e o país fecham",
+   "resumo": "O comércio criou 270 postos e os serviços, 144. A construção perdeu 169 e a indústria, 117. No ano, o saldo é de 2.173 vagas.",
+   "angulo": "A perda na construção chama atenção numa cidade com obras de encosta e drenagem contratadas neste mês.",
+   "fonte": "Prefeitura de Juiz de Fora",
+   "url": "https://www.pjf.mg.gov.br/noticias/view.php?modo=link2&idnoticia2=90253",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [],
+  "previa": "1-1irvagx"
+ },
+ {
+  "endereco": "alerta-vermelho-de-calor-vai-ate-sabado-a-noite",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Alerta vermelho de calor vai até sábado à noite",
+   "resumo": "O Inmet prorrogou o aviso, que terminaria ontem, até as 23h59 de 2 de janeiro. Juiz de Fora está entre os 787 municípios mineiros em alerta.",
+   "angulo": "O calor é perigoso para idosos, crianças e quem trabalha na rua. Tontura, náusea e dor de cabeça forte pedem atendimento.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/cidades/2026/12/30/inmet-estende-alerta-de-onda-de-calor-em-minas-e-estado-pode-ter-sete-dias-de-temperaturas-extremas",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-02",
+    "texto": "Fim previsto do alerta vermelho de calor, às 23h59.",
+    "url": "https://www.otempo.com.br/cidades/2026/12/30/inmet-estende-alerta-de-onda-de-calor-em-minas-e-estado-pode-ter-sete-dias-de-temperaturas-extremas"
+   }
+  ],
+  "previa": "1-5ho3hr"
+ },
+ {
+  "endereco": "prefeitura-publicou-r-114-milhoes-em-compras-66-em-saude",
+  "publicada": "2026-12-31",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "Prefeitura publicou R$ 114 milhões em compras, 66% em saúde",
+   "resumo": "Foram 36 licitações e contratações de 11/11 a 31/12. Equipamentos médicos e medicamentos estão entre as maiores.",
+   "porque": "O contrato de R$ 50 milhões com a Caixa para a folha de pagamento ficou fora da soma.",
+   "doc": "Compras da Prefeitura no PNCP",
+   "url": "https://pncp.gov.br/app/editais?q=&orgaos=18338178000102",
+   "docs": [],
+   "data": "2026-12-31"
+  },
+  "fatos": [],
+  "previa": "1-1pi0pup"
  }
 ]
