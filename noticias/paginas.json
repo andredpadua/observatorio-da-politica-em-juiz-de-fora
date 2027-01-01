@@ -1402,12 +1402,12 @@
   "apuracao": {
    "eixo": "Dinheiro público",
    "titulo": "Prefeitura publicou R$ 114 milhões em compras, 66% em saúde",
-   "resumo": "Foram 36 licitações e contratações de 11/11 a 31/12. Equipamentos médicos e medicamentos estão entre as maiores.",
+   "resumo": "Foram 35 licitações e contratações de 12/11 a 1º/1. Equipamentos médicos e medicamentos estão entre as maiores.",
    "porque": "O contrato de R$ 50 milhões com a Caixa para a folha de pagamento ficou fora da soma.",
    "doc": "Compras da Prefeitura no PNCP",
    "url": "https://pncp.gov.br/app/editais?q=&orgaos=18338178000102",
    "docs": [],
-   "data": "2026-12-31"
+   "data": "2027-01-01"
   },
   "fatos": [],
   "previa": "1-1pi0pup"
@@ -1443,5 +1443,121 @@
   "edicao_de": "2026-12-31",
   "fatos": [],
   "previa": "1-1x1zerb"
+ },
+ {
+  "endereco": "santa-luzia-nova-empresa-e-habilitada-por-r-155-2-milhoes",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Santa Luzia: nova empresa é habilitada por R$ 155,2 milhões",
+   "resumo": "A ETC Empreendimentos pode assumir a drenagem e o esgoto do bairro, depois da rescisão do contrato de R$ 161,7 milhões com o consórcio liderado pela Infracon. A KTM, quarta colocada, anunciou recurso e tem até 5 de janeiro para apresentar as razões.",
+   "angulo": "A KTM ofereceu R$ 147,2 milhões, mas perdeu na nota técnica, que pesa 70%. O contrato original é de abril, e nenhuma obra começou.",
+   "fonte": "Folha JF",
+   "url": "https://folhajf.com.br/obra-corrego-santa-luzia-atualizacao/",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-05",
+    "texto": "Fim do prazo para a KTM apresentar o recurso na licitação do Santa Luzia. As respostas vão até 8 de janeiro.",
+    "url": "https://folhajf.com.br/obra-corrego-santa-luzia-atualizacao/"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-31",
+    "texto": "Nova empresa para o Santa Luzia",
+    "url": "https://folhajf.com.br/obra-corrego-santa-luzia-atualizacao/"
+   }
+  ],
+  "previa": "1-1cflifj"
+ },
+ {
+  "endereco": "alerta-de-tempestade-vale-ate-o-fim-da-noite-de-hoje",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Alerta de tempestade vale até o fim da noite de hoje",
+   "resumo": "O Inmet prevê chuva de 20 a 30 milímetros por hora, vento de 40 a 60 km/h e possível granizo. A máxima é de 33°C. O alerta vermelho de calor segue até amanhã à noite.",
+   "angulo": "Não se abrigue debaixo de árvore. Em emergência, ligue 199, da Defesa Civil, ou 193, dos Bombeiros.",
+   "fonte": "Acessa",
+   "url": "https://www.acessa.com/cidade/2026/12/347037-juiz-de-fora-tem-previsao-de-calor-e-alerta-de-tempestade-para-o-primeiro-dia-de-2027.html",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [],
+  "previa": "1-1atr0nx"
+ },
+ {
+  "endereco": "prefeitura-remaneja-r-12-6-milhoes-no-fim-do-ano",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Prefeitura remaneja R$ 12,6 milhões no fim do ano",
+   "resumo": "O decreto 18.159 reforça a saúde com R$ 4,1 milhões, o pagamento de dívidas judiciais com R$ 2,5 milhões e as creches com R$ 1,8 milhão. A limpeza urbana recebe R$ 1,9 milhão, e mais da metade vai para a previdência dos servidores.",
+   "angulo": "O dinheiro saiu de outras áreas do orçamento de 2026. Parte foi retirada da própria saúde, da folha de pagamento.",
+   "fonte": "Diário Oficial de Juiz de Fora",
+   "url": "https://www.pjf.mg.gov.br/e_atos/e_atos_vis.php?id=149576",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-30",
+    "texto": "R$ 12,6 milhões remanejados",
+    "url": "https://www.pjf.mg.gov.br/e_atos/e_atos_vis.php?id=149576"
+   }
+  ],
+  "previa": "1-1sxk3yl"
+ },
+ {
+  "endereco": "volta-do-feriado-deve-encher-as-estradas-no-domingo",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Volta do feriado deve encher as estradas no domingo",
+   "resumo": "O retorno se concentra das 6h às 22h. Na BR-116, a concessionária espera o pico na segunda. Nas rodovias estaduais de pista simples, veículos de grande porte não circulam hoje até o meio-dia.",
+   "angulo": "Quem puder deve evitar esse horário. Na BR-040, o socorro é gratuito pelo 0800 003 1040.",
+   "fonte": "Tribuna de Minas",
+   "url": "https://tribunademinas.com.br/noticias/regiao/30-12-2026/movimento-nas-rodovias.html",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [],
+  "previa": "1-jn1eo0"
+ },
+ {
+  "endereco": "ruas-de-31-bairros-recebem-asfalto-em-tres-dias",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Ruas de 31 bairros recebem asfalto em três dias",
+   "resumo": "A Empav trabalhou de 28 a 30 de dezembro em bairros como Linhares, Santa Luzia e São Pedro e nas avenidas Rio Branco, Itamar Franco e Coronel Vidal.",
+   "angulo": "É remendo, não recapeamento. Se o buraco voltar com a chuva, vale registrar o endereço e cobrar de novo.",
+   "fonte": "Prefeitura de Juiz de Fora",
+   "url": "https://www.pjf.mg.gov.br/noticias/view.php?modo=link2&idnoticia2=90255",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [],
+  "previa": "1-1t1gt1g"
+ },
+ {
+  "endereco": "hemominas-abre-amanha-das-7h-as-12h",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Hemominas abre amanhã, das 7h às 12h",
+   "resumo": "O hemocentro de Juiz de Fora fecha hoje e atende no sábado. No Estado, só ele e o de BH recebem doadores nesse dia.",
+   "angulo": "O agendamento é pela internet ou pelo aplicativo MGapp.",
+   "fonte": "Diário de Contagem",
+   "url": "https://www.diariodecontagem.com.br/Materia/21289/17/hemominas-muda-horarios-na-quinta-e-fecha-na-sexta-feira-11/",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [],
+  "previa": "1-1p0ondl"
  }
 ]
