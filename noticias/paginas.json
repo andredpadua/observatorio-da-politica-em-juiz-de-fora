@@ -1575,5 +1575,127 @@
   "edicao_de": "2027-01-01",
   "fatos": [],
   "previa": "1-fiub3d"
+ },
+ {
+  "endereco": "iss-sobe-4-58-com-6-de-desconto-a-vista-para-autonomos",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "ISS sobe 4,58%, com 6% de desconto à vista para autônomos",
+   "resumo": "O decreto 18.161 corrige o imposto pela inflação. O autônomo pode pagar tudo até 29 de janeiro, com desconto, ou dividir em 12 parcelas. As guias saem no dia 7, no site da Prefeitura, e no dia 11, nos postos do Diga.",
+   "angulo": "A primeira parcela também vence em 29 de janeiro, que é o último dia para contestar o valor. Empresas no regime de estimativa pagam até o quinto dia útil do mês seguinte.",
+   "fonte": "Diário Oficial de Juiz de Fora",
+   "url": "https://www.pjf.mg.gov.br/e_atos/e_atos_vis.php?id=149530",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2027-01-02",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-07",
+    "texto": "Guias do ISS dos autônomos ficam disponíveis no site da Prefeitura.",
+    "url": "https://www.pjf.mg.gov.br/e_atos/e_atos_vis.php?id=149530"
+   },
+   {
+    "tipo": "agenda",
+    "data": "2027-01-29",
+    "texto": "Autônomos: último dia do ISS à vista com 6% de desconto e vencimento da primeira parcela.",
+    "url": "https://www.pjf.mg.gov.br/e_atos/e_atos_vis.php?id=149530"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-31",
+    "texto": "ISS de 2027",
+    "url": "https://www.pjf.mg.gov.br/e_atos/e_atos_vis.php?id=149530"
+   }
+  ],
+  "previa": "1-1n7prii"
+ },
+ {
+  "endereco": "prefeita-vai-a-brasilia-e-bh-atras-de-recursos",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Prefeita vai a Brasília e BH atrás de recursos",
+   "resumo": "Margarida Salomão (PT) fica na cidade durante as posses de Lula, no dia 5, e de Cleitinho, no dia 6. As viagens estão previstas para meados de janeiro.",
+   "angulo": "O orçamento deste ano nasceu com rombo de R$ 169,3 milhões. Os pedidos que ela levará não foram detalhados.",
+   "fonte": "Tribuna de Minas",
+   "url": "https://tribunademinas.com.br/colunas/painel/01-01-2027/margarida-salomao-vai-atras-de-recursos-logo-apos-as-posses-de-lula-e-de-cleitinho.html",
+   "data": "2027-01-01"
+  },
+  "edicao_de": "2027-01-02",
+  "fatos": [],
+  "previa": "1-x2ejsc"
+ },
+ {
+  "endereco": "r-3-milhoes-saem-da-divida-e-vao-para-o-pasep",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "R$ 3 milhões saem da dívida e vão para o Pasep",
+   "resumo": "O decreto 18.160 tira o valor da linha de pagamento da dívida contratada e reforça a contribuição obrigatória ao Pasep, ainda no orçamento de 2026.",
+   "angulo": "É troca de lugar dentro da Secretaria da Fazenda, sem gasto novo no total.",
+   "fonte": "Diário Oficial de Juiz de Fora",
+   "url": "https://www.pjf.mg.gov.br/e_atos/e_atos_vis.php?id=149577",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2027-01-02",
+  "fatos": [],
+  "previa": "1-1qyh4vi"
+ },
+ {
+  "endereco": "dezembro-foi-o-mais-quente-em-14-anos",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Dezembro foi o mais quente em 14 anos",
+   "resumo": "A média foi de 22,72°C, só abaixo da de 2012. Em 17 das 31 noites, a temperatura não caiu abaixo de 20°C. O recorde anterior para o mês era de sete noites.",
+   "angulo": "A conta é da Folha JF, com dados da estação do Inmet na UFJF. O calor elevou o consumo de água, e quatro bairros tiveram falhas no abastecimento.",
+   "fonte": "Folha JF",
+   "url": "https://folhajf.com.br/juiz-de-fora-dezembro-mais-quente-14-anos/",
+   "data": "2027-01-01"
+  },
+  "edicao_de": "2027-01-02",
+  "fatos": [],
+  "previa": "1-1wyqc80"
+ },
+ {
+  "endereco": "edital-de-r-1-milhao-para-a-cultura-fecha-no-dia-10",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Edital de R$ 1 milhão para a cultura fecha no dia 10",
+   "resumo": "Cinco projetos recebem R$ 200 mil cada um. Podem concorrer espaços, eventos e grupos com pelo menos três anos de atuação ou três edições realizadas. A inscrição é pela plataforma Prefeitura Ágil.",
+   "angulo": "Uma vaga é reservada a proponentes negros e outra a indígenas. Dúvidas: (32) 3212-8456.",
+   "fonte": "Tribuna de Minas",
+   "url": "https://tribunademinas.com.br/noticias/cultura/20-12-2026/acoes-culturais-pela-pnab.html",
+   "data": "2026-12-20"
+  },
+  "edicao_de": "2027-01-02",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-10",
+    "texto": "Último dia de inscrição no edital de R$ 1 milhão da Funalfa, até as 23h59.",
+    "url": "https://tribunademinas.com.br/noticias/cultura/20-12-2026/acoes-culturais-pela-pnab.html"
+   }
+  ],
+  "previa": "1-1urs754"
+ },
+ {
+  "endereco": "prefeitura-publicou-r-113-8-milhoes-em-compras-66-em-saude",
+  "publicada": "2027-01-02",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "Prefeitura publicou R$ 113,8 milhões em compras, 66% em saúde",
+   "resumo": "Foram 34 licitações e contratações de 13/11 a 2/1. Equipamentos médicos e medicamentos estão entre as maiores.",
+   "porque": "O contrato de R$ 50 milhões com a Caixa para a folha de pagamento ficou fora da soma.",
+   "doc": "Compras da Prefeitura no PNCP",
+   "url": "https://pncp.gov.br/app/editais?q=&orgaos=18338178000102",
+   "docs": [],
+   "data": "2027-01-02"
+  },
+  "fatos": [],
+  "previa": "1-15tfiay"
  }
 ]
